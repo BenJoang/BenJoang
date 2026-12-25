@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="187" viewBox="0 0 430 187" role="img" aria-label="魔塔救公主·零 · 核心程序 · 十种石像，自由搭配。我负责勇者的战斗、行动和地图交互。 I wrote the combat, movement and map interactions for this tower RPG.">
+<title>魔塔救公主·零 · 核心程序 · 十种石像，自由搭配。我负责勇者的战斗、行动和地图交互。 I wrote the combat, movement and map interactions for this tower RPG.</title>
+<style>@keyframes bob{50%{transform:translateY(-1px)}}
+@keyframes fire{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.82)}}
+@keyframes blink{0%,100%{opacity:.9}45%{opacity:.24}}
+@keyframes breeze{to{transform:translateX(-32px)}}
+@media(prefers-reduced-motion:no-preference){
+.flame{transform-origin:50% 100%;transform-box:fill-box;animation:fire .85s steps(3) infinite}
+.bob{animation:bob 3s steps(2) infinite}
+.glow{animation:blink 2.8s ease-in-out infinite}
+.wave{animation:breeze 10s linear infinite}}</style>
+<rect width="430" height="187" fill="#ffffff"/>
+<g transform="translate(5 13) scale(2)" opacity="1" shape-rendering="crispEdges"><g class=""><path fill="#203439" d="M13 0h4v1H13zM11 1h2v1H11zM16 1h1v1H16zM10 2h1v1H10zM16 2h1v1H16zM9 3h1v1H9zM15 3h1v1H15zM8 4h1v1H8zM14 4h1v1H14zM7 5h1v1H7zM13 5h1v1H13zM2 6h2v1H2zM6 6h1v1H6zM12 6h1v1H12zM2 7h1v1H2zM4 7h2v1H4zM11 7h1v1H11zM2 8h1v1H2zM5 8h1v1H5zM10 8h1v1H10zM3 9h1v1H3zM6 9h1v1H6zM9 9h1v1H9zM4 10h1v1H4zM7 10h2v1H7zM4 11h1v1H4zM6 11h1v1H6zM9 11h1v1H9zM3 12h1v1H3zM6 12h2v1H6zM10 12h1v1H10zM2 13h1v1H2zM5 13h1v1H5zM8 13h2v1H8zM1 14h1v1H1zM4 14h1v1H4zM1 15h1v1H1zM3 15h1v1H3zM2 16h1v1H2z"/><path fill="#e4f6ff" d="M13 1h1v1H13zM11 2h1v1H11zM13 2h1v1H13zM10 3h1v1H10zM12 3h1v1H12zM9 4h1v1H9zM11 4h1v1H11zM8 5h1v1H8zM10 5h1v1H10zM7 6h1v1H7zM9 6h1v1H9zM6 7h1v1H6zM8 7h1v1H8zM6 8h2v1H6z"/><path fill="#fff9dc" d="M14 1h1v1H14zM12 2h1v1H12zM4 3h1v1H4zM11 3h1v1H11zM10 4h1v1H10zM9 5h1v1H9zM8 6h1v1H8zM7 7h1v1H7zM13 10h1v1H13z"/><path fill="#8cb2ad" d="M15 1h1v1H15zM15 2h1v1H15zM7 9h1v1H7z"/><path fill="#ffd36d" d="M4 2h1v1H4zM3 3h1v1H3zM5 3h1v1H5zM4 4h1v1H4zM3 8h1v1H3zM4 9h1v1H4zM13 9h1v1H13zM5 10h1v1H5zM12 10h1v1H12zM14 10h1v1H14zM7 11h1v1H7zM13 11h1v1H13zM8 12h1v1H8zM2 14h1v1H2zM2 15h1v1H2z"/><path fill="#cde9dc" d="M14 2h1v1H14zM13 3h1v1H13zM12 4h1v1H12zM11 5h1v1H11zM10 6h1v1H10zM9 7h1v1H9zM8 8h1v1H8z"/><path fill="#476568" d="M14 3h1v1H14zM13 4h1v1H13zM12 5h1v1H12zM11 6h1v1H11zM10 7h1v1H10zM9 8h1v1H9zM8 9h1v1H8zM5 12h1v1H5zM4 13h1v1H4zM3 14h1v1H3z"/><path fill="#e59436" d="M3 7h1v1H3zM4 8h1v1H4zM5 9h1v1H5zM6 10h1v1H6zM8 11h1v1H8zM9 12h1v1H9z"/><path fill="#0d836f" d="M5 11h1v1H5zM4 12h1v1H4zM3 13h1v1H3z"/></g></g>
+<text x="54" y="41" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="25" fill="#1c302e">魔塔救公主·零</text>
+<text x="400" y="39" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="16" fill="#087a67">核心程序</text>
+<path d="M409 38l11 -11m-10 0h10v10" fill="none" stroke="#087a67" stroke-width="1.9" stroke-linecap="round" />
+<text x="6" y="80" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="19.5" fill="#374e4b">十种石像，自由搭配。我负责勇者的战斗、行</text>
+<text x="6" y="108" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="19.5" fill="#374e4b">动和地图交互。</text>
+<text x="6" y="137" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="16.5" fill="#586e70" font-style="italic">I wrote the combat, movement and map</text>
+<text x="6" y="159" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="16.5" fill="#586e70" font-style="italic">interactions for this tower RPG.</text>
+<path d="M6 186H424" fill="none" stroke="#d9e6e2" stroke-width="1" stroke-linecap="round" />
+</svg>

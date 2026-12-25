@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="117" viewBox="0 0 900 117" role="img" aria-label="山洪监测 · 视觉算法 · 把图像分割和光流结合起来，从视频里看出水在哪里、往哪儿流。 I combine segmentation and optical flow to track moving water in flood footage.">
+<title>山洪监测 · 视觉算法 · 把图像分割和光流结合起来，从视频里看出水在哪里、往哪儿流。 I combine segmentation and optical flow to track moving water in flood footage.</title>
+<style>@keyframes bob{50%{transform:translateY(-1px)}}
+@keyframes fire{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.82)}}
+@keyframes blink{0%,100%{opacity:.9}45%{opacity:.24}}
+@keyframes breeze{to{transform:translateX(-32px)}}
+@media(prefers-reduced-motion:no-preference){
+.flame{transform-origin:50% 100%;transform-box:fill-box;animation:fire .85s steps(3) infinite}
+.bob{animation:bob 3s steps(2) infinite}
+.glow{animation:blink 2.8s ease-in-out infinite}
+.wave{animation:breeze 10s linear infinite}}</style>
+<rect width="900" height="117" fill="#ffffff"/>
+<g transform="translate(8 24) scale(2.35)" opacity="1" shape-rendering="crispEdges"><g class=""><path fill="#e4f6ff" d="M10 0h5v1H10zM14 1h1v1H14zM15 2h2v1H15zM11 3h3v1H11zM16 3h1v1H16zM4 4h1v1H4zM9 4h1v1H9zM14 4h3v1H14zM13 5h1v1H13zM3 6h1v1H3zM2 7h2v1H2zM13 7h1v1H13zM15 7h2v1H15zM11 8h1v1H11zM17 8h1v1H17zM8 9h2v1H8zM0 10h1v1H0z"/><path fill="#83c4e5" d="M8 1h6v1H8zM6 2h2v1H6zM14 2h1v1H14zM5 3h1v1H5zM5 4h1v1H5zM4 5h1v1H4zM4 6h1v1H4zM14 7h1v1H14zM2 8h1v1H2zM12 8h2v1H12zM1 9h2v1H1zM10 9h2v1H10zM1 10h1v1H1zM6 14h5v1H6z"/><path fill="#4ea8bd" d="M8 2h6v1H8zM6 3h3v1H6zM14 3h2v1H14zM6 4h2v1H6zM5 5h2v1H5zM5 6h2v1H5zM4 7h2v1H4zM3 8h3v1H3zM14 8h3v1H14zM3 9h4v1H3zM12 9h3v1H12zM2 10h10v1H2zM0 11h9v1H0zM15 12h2v1H15zM2 14h1v1H2z"/><path fill="#2c7196" d="M9 3h2v1H9zM8 4h1v1H8zM7 5h1v1H7zM7 6h1v1H7zM6 7h1v1H6zM6 8h1v1H6zM7 9h1v1H7zM15 9h3v1H15zM12 10h4v1H12zM9 11h4v1H9zM0 12h9v1H0z"/><path fill="#29605a" d="M16 10h2v1H16zM13 11h2v1H13zM9 12h3v1H9zM1 13h7v1H1zM13 14h2v1H13zM5 15h2v1H5z"/></g></g>
+<text x="70" y="42" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="26" fill="#1c302e">山洪监测</text>
+<path d="M199 35H790" fill="none" stroke="#7ebaa9" stroke-width="1.5" stroke-linecap="round" stroke-dasharray=".45 6"/>
+<text x="868" y="41" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="17" fill="#087a67">视觉算法</text>
+<path d="M882 39l11 -11m-10 0h10v10" fill="none" stroke="#087a67" stroke-width="1.9" stroke-linecap="round" />
+<text x="70" y="75" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="19" fill="#374e4b">把图像分割和光流结合起来，从视频里看出水在哪里、往哪儿流。</text>
+<text x="70" y="100" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="16.8" fill="#586e70" font-style="italic">I combine segmentation and optical flow to track moving water in flood footage.</text>
+</svg>

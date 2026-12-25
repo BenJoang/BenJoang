@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="222" viewBox="0 0 900 222" role="img" aria-label="2026.06.22 – 2026.12.25，174 次贡献 · 48 个活跃日。GitHub 周贡献曲线。">
+<title>2026.06.22 – 2026.12.25，174 次贡献 · 48 个活跃日。GitHub 周贡献曲线。</title>
+<style>@keyframes bob{50%{transform:translateY(-1px)}}
+@keyframes fire{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.82)}}
+@keyframes blink{0%,100%{opacity:.9}45%{opacity:.24}}
+@keyframes breeze{to{transform:translateX(-32px)}}
+@media(prefers-reduced-motion:no-preference){
+.flame{transform-origin:50% 100%;transform-box:fill-box;animation:fire .85s steps(3) infinite}
+.bob{animation:bob 3s steps(2) infinite}
+.glow{animation:blink 2.8s ease-in-out infinite}
+.wave{animation:breeze 10s linear infinite}}</style>
+<rect width="900" height="222" fill="#0d1117"/>
+<text x="6" y="31" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="21" fill="#c6d9d4">174 次贡献 · 48 个活跃日</text>
+<text x="894" y="31" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="17" fill="#a0b8b5">每周贡献   /   2026.06.22 – 2026.12.25</text>
+<text x="29" y="194.0" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="14" fill="#a0b8b5" font-style="italic">0</text>
+<path d="M38 189.0H887" fill="none" stroke="#2b3b40" stroke-width="1" stroke-linecap="round" />
+<text x="29" y="143.0" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="14" fill="#a0b8b5" font-style="italic">12</text>
+<path d="M38 138.0H887" fill="none" stroke="#2b3b40" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 5"/>
+<text x="29" y="92.0" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="14" fill="#a0b8b5" font-style="italic">24</text>
+<path d="M38 87.0H887" fill="none" stroke="#2b3b40" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 5"/>
+<defs><linearGradient id="mist" x2="0" y2="1"><stop stop-color="#4cc5ab" stop-opacity=".32"/><stop offset="1" stop-color="#4cc5ab" stop-opacity=".035"/></linearGradient></defs>
+<path d="M38.0 129.5C54.33 129.5 54.33 138.0 70.65 138.0C86.98 138.0 86.98 159.25 103.31 159.25C119.64 159.25 119.64 87.0 135.96 87.0C152.29 87.0 152.29 184.75 168.62 184.75C184.94 184.75 184.94 189.0 201.27 189.0C217.59 189.0 217.59 184.75 233.92 184.75C250.25 184.75 250.25 189.0 266.58 189.0C282.9 189.0 282.9 172.0 299.23 172.0C315.56 172.0 315.56 172.0 331.88 172.0C348.21 172.0 348.21 150.75 364.54 150.75C380.87 150.75 380.87 108.25 397.19 108.25C413.52 108.25 413.52 189.0 429.85 189.0C446.18 189.0 446.18 189.0 462.5 189.0C478.82 189.0 478.82 189.0 495.15 189.0C511.48 189.0 511.48 189.0 527.81 189.0C544.13 189.0 544.13 172.0 560.46 172.0C576.79 172.0 576.79 189.0 593.12 189.0C609.44 189.0 609.44 189.0 625.77 189.0C642.1 189.0 642.1 172.0 658.42 172.0C674.75 172.0 674.75 189.0 691.08 189.0C707.4 189.0 707.4 155.0 723.73 155.0C740.06 155.0 740.06 133.75 756.38 133.75C772.71 133.75 772.71 189.0 789.04 189.0C805.37 189.0 805.37 121.0 821.69 121.0C838.02 121.0 838.02 121.0 854.35 121.0C870.67 121.0 870.67 112.5 887.0 112.5V189H38Z" fill="url(#mist)"/>
+<path d="M38.0 129.5C54.33 129.5 54.33 138.0 70.65 138.0C86.98 138.0 86.98 159.25 103.31 159.25C119.64 159.25 119.64 87.0 135.96 87.0C152.29 87.0 152.29 184.75 168.62 184.75C184.94 184.75 184.94 189.0 201.27 189.0C217.59 189.0 217.59 184.75 233.92 184.75C250.25 184.75 250.25 189.0 266.58 189.0C282.9 189.0 282.9 172.0 299.23 172.0C315.56 172.0 315.56 172.0 331.88 172.0C348.21 172.0 348.21 150.75 364.54 150.75C380.87 150.75 380.87 108.25 397.19 108.25C413.52 108.25 413.52 189.0 429.85 189.0C446.18 189.0 446.18 189.0 462.5 189.0C478.82 189.0 478.82 189.0 495.15 189.0C511.48 189.0 511.48 189.0 527.81 189.0C544.13 189.0 544.13 172.0 560.46 172.0C576.79 172.0 576.79 189.0 593.12 189.0C609.44 189.0 609.44 189.0 625.77 189.0C642.1 189.0 642.1 172.0 658.42 172.0C674.75 172.0 674.75 189.0 691.08 189.0C707.4 189.0 707.4 155.0 723.73 155.0C740.06 155.0 740.06 133.75 756.38 133.75C772.71 133.75 772.71 189.0 789.04 189.0C805.37 189.0 805.37 121.0 821.69 121.0C838.02 121.0 838.02 121.0 854.35 121.0C870.67 121.0 870.67 112.5 887.0 112.5" fill="none" stroke="#4cc5ab" stroke-width="2.25" stroke-linecap="round" />
+<text x="38.0" y="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="15.8" fill="#a0b8b5" font-style="italic">Jun</text>
+<text x="103.31" y="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="15.8" fill="#a0b8b5" font-style="italic">Jul</text>
+<text x="233.92" y="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="15.8" fill="#a0b8b5" font-style="italic">Aug</text>
+<text x="397.19" y="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="15.8" fill="#a0b8b5" font-style="italic">Sep</text>
+<text x="527.81" y="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="15.8" fill="#a0b8b5" font-style="italic">Oct</text>
+<text x="658.42" y="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="15.8" fill="#a0b8b5" font-style="italic">Nov</text>
+<text x="821.69" y="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="15.8" fill="#a0b8b5" font-style="italic">Dec</text>
+<path d="M135.96 87.0V65.0" fill="none" stroke="#ff9a5e" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="2 4"/>
+<circle cx="135.96" cy="87.0" r="4.6" fill="#ff9a5e" stroke="#0d1117" stroke-width="1.8"/>
+<text x="144.96" y="70.0" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="16.5" fill="#ffaf7a">魔塔 v1.0.0</text>
+<path d="M821.69 121.0V72" fill="none" stroke="#ff9a5e" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="2 4"/>
+<circle cx="821.69" cy="121.0" r="4.6" fill="#ff9a5e" stroke="#0d1117" stroke-width="1.8"/>
+<text x="812.69" y="77" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="16.5" fill="#ffaf7a">Basalt 首批 PR 合并</text>
+</svg>

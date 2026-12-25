@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="83" viewBox="0 0 430 83" role="img" aria-label="像素与水流 · in frames">
+<title>像素与水流 · in frames</title>
+<style>@keyframes bob{50%{transform:translateY(-1px)}}
+@keyframes fire{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.82)}}
+@keyframes blink{0%,100%{opacity:.9}45%{opacity:.24}}
+@keyframes breeze{to{transform:translateX(-32px)}}
+@media(prefers-reduced-motion:no-preference){
+.flame{transform-origin:50% 100%;transform-box:fill-box;animation:fire .85s steps(3) infinite}
+.bob{animation:bob 3s steps(2) infinite}
+.glow{animation:blink 2.8s ease-in-out infinite}
+.wave{animation:breeze 10s linear infinite}}</style>
+<rect width="430" height="83" fill="#0d1117"/>
+<text x="5" y="64" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="24" fill="#edf5ef">像素与水流</text>
+<text x="145" y="63" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="16" fill="#a0b8b5" font-style="italic">in frames</text>
+<svg x="235" y="51" width="151" height="16" overflow="hidden"><g transform="translate(0 8)"><path d="M0 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0q8 -5 16 0t16 0" fill="none" stroke="#508b7f" stroke-width="1.3" stroke-linecap="round" class="wave"/></g></svg>
+<g transform="translate(397 47) scale(1.9)" opacity="1" shape-rendering="crispEdges"><g class="bob"><path fill="#203439" d="M2 0h3v1H2zM8 0h3v1H8zM1 1h1v1H1zM5 1h1v1H5zM7 1h1v1H7zM11 1h1v1H11zM0 2h1v1H0zM6 2h1v1H6zM12 2h1v1H12zM0 3h1v1H0zM12 3h1v1H12zM0 4h1v1H0zM12 4h1v1H12zM0 5h1v1H0zM12 5h1v1H12zM1 6h1v1H1zM11 6h1v1H11zM2 7h1v1H2zM10 7h1v1H10zM3 8h1v1H3zM9 8h1v1H9zM4 9h1v1H4zM8 9h1v1H8zM5 10h1v1H5zM7 10h1v1H7zM6 11h1v1H6z"/><path fill="#fbaf7b" d="M2 1h2v1H2zM1 2h1v1H1zM4 2h1v1H4zM1 3h1v1H1zM3 3h1v1H3z"/><path fill="#f56a37" d="M4 1h1v1H4zM8 1h3v1H8zM5 2h1v1H5zM7 2h4v1H7zM4 3h7v1H4zM1 4h10v1H1zM1 5h9v1H1zM2 6h7v1H2zM3 7h5v1H3zM4 8h3v1H4zM5 9h1v1H5z"/><path fill="#fff9dc" d="M2 2h2v1H2zM2 3h1v1H2z"/><path fill="#b8372b" d="M11 2h1v1H11zM11 3h1v1H11zM11 4h1v1H11zM10 5h2v1H10zM9 6h2v1H9zM8 7h2v1H8zM7 8h2v1H7zM6 9h2v1H6zM6 10h1v1H6z"/></g></g>
+</svg>

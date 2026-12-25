@@ -1,8 +1,25 @@
-### Exploring systems that see, reason, and run locally.
+<p>
+<a href="https://benjoang.github.io/"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/hello-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/hello-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/hello-dark.svg"><img src="./assets/hello-light.svg" alt="BenJoang · 给勇者写战斗逻辑，让 AI 融入生活。 I make games and bring AI into everyday life. benjoang.github.io" width="100%"></picture></a>
+</p>
 
-- **Vision** — Sudden water & hazard segmentation, optical flow, and real-world monitoring pipelines.
-- **Local AI** — Benchmarking and contributing to [Basalt](https://github.com/jesdga95/basalt) on NVIDIA Blackwell GPUs.
-- **Agents** — Building [LLM-Graph](https://github.com/BenJoang/LLM-Graph), a persistent multi-node LangGraph runtime.
-- **Games** — Core gameplay scripting for [*Mota: Save Princess Zero*](https://github.com/BenJoang/Mota-save-princess-zero).
+<p>
+<picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/works-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/works-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/works-dark.svg"><img src="./assets/works-light.svg" alt="作品选 · selected work" width="100%"></picture>
+<a href="https://github.com/BenJoang/Mota-save-princess-zero"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mota-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/mota-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/mota-dark.svg"><img src="./assets/mota-light.svg" alt="魔塔救公主·零 · 核心程序 · 十种石像，自由搭配。我负责勇者的战斗、行动和地图交互。 I wrote the combat, movement and map interactions for this tower RPG." width="100%"></picture></a>
+<a href="https://github.com/BenJoang/LLM-Graph"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/graph-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/graph-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/graph-dark.svg"><img src="./assets/graph-light.svg" alt="LLM-Graph · 作者 · 我写了个 QQ 机器人，能分群记事、看图、查资料，还会发语音。 A QQ bot with memory for each group, image recognition, web search and voice replies." width="100%"></picture></a>
+<a href="https://github.com/jesdga95/basalt/pulls?q=is%3Apr+author%3ABenJoang+is%3Amerged"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/basalt-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/basalt-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/basalt-dark.svg"><img src="./assets/basalt-light.svg" alt="Basalt · jesdga95/basalt · 9,936 stars · BenJoang 提供基准数据 · 19 PRs merged · 2026-12-25 · 针对 NVIDIA Blackwell 显卡优化的本地大语言模型推理引擎。 A local LLM inference engine optimized for NVIDIA Blackwell GPUs." width="100%"></picture></a>
+<a href="https://benjoang.github.io/#water"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/water-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/water-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/water-dark.svg"><img src="./assets/water-light.svg" alt="山洪监测 · 视觉算法 · 把图像分割和光流结合起来，从视频里看出水在哪里、往哪儿流。 I combine segmentation and optical flow to track moving water in flood footage." width="100%"></picture></a>
+</p>
 
-Portfolio → **[benjoang.github.io](https://benjoang.github.io)**
+<p>
+<picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/activity-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg"><img src="./assets/activity-light.svg" alt="代码足迹 · on GitHub" width="100%"></picture>
+<a href="https://github.com/BenJoang?tab=overview&amp;from=2026-06-22&amp;to=2026-12-25"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/weeks-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/weeks-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/weeks-dark.svg"><img src="./assets/weeks-light.svg" alt="2026.06.22 – 2026.12.25，174 次贡献 · 48 个活跃日。GitHub 周贡献曲线。" width="100%"></picture></a>
+</p>
+
+<p>
+<picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/frames-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/frames-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/frames-dark.svg"><img src="./assets/frames-light.svg" alt="像素与水流 · in frames" width="100%"></picture>
+<a href="https://benjoang.github.io/"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/stills-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/stills-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/stills-dark.svg"><img src="./assets/stills-light.svg" alt="《魔塔救公主·零》主塔一层战斗画面、光流方向与峡谷山洪分割图。查看完整作品集。" width="100%"></picture></a>
+</p>
+
+<p>
+<a href="https://benjoang.github.io/"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/end-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/end-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/end-dark.svg"><img src="./assets/end-light.svg" alt="存个档，明天接着写。  https://benjoang.github.io/" width="100%"></picture></a>
+</p>

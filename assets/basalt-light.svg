@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="117" viewBox="0 0 900 117" role="img" aria-label="Basalt · jesdga95/basalt · 9,936 stars · BenJoang 提供基准数据 · 19 PRs merged · 2026-12-25 · 针对 NVIDIA Blackwell 显卡优化的本地大语言模型推理引擎。 A local LLM inference engine optimized for NVIDIA Blackwell GPUs.">
+<title>Basalt · jesdga95/basalt · 9,936 stars · BenJoang 提供基准数据 · 19 PRs merged · 2026-12-25 · 针对 NVIDIA Blackwell 显卡优化的本地大语言模型推理引擎。 A local LLM inference engine optimized for NVIDIA Blackwell GPUs.</title>
+<style>@keyframes bob{50%{transform:translateY(-1px)}}
+@keyframes fire{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.82)}}
+@keyframes blink{0%,100%{opacity:.9}45%{opacity:.24}}
+@keyframes breeze{to{transform:translateX(-32px)}}
+@media(prefers-reduced-motion:no-preference){
+.flame{transform-origin:50% 100%;transform-box:fill-box;animation:fire .85s steps(3) infinite}
+.bob{animation:bob 3s steps(2) infinite}
+.glow{animation:blink 2.8s ease-in-out infinite}
+.wave{animation:breeze 10s linear infinite}}</style>
+<rect width="900" height="117" fill="#ffffff"/>
+<g transform="translate(8 24) scale(2.35)" opacity="1" shape-rendering="crispEdges"><g class=""><path fill="#203439" d="M0 1h2v1H0zM0 2h1v1H0zM2 2h15v1H2zM0 3h1v1H0zM2 3h1v1H2zM17 3h1v1H17zM0 4h1v1H0zM2 4h1v1H2zM4 4h4v1H4zM10 4h4v1H10zM17 4h1v1H17zM0 5h1v1H0zM3 5h2v1H3zM8 5h3v1H8zM14 5h2v1H14zM17 5h1v1H17zM0 6h1v1H0zM3 6h1v1H3zM8 6h2v1H8zM15 6h1v1H15zM17 6h1v1H17zM0 7h1v1H0zM3 7h1v1H3zM5 7h1v1H5zM8 7h2v1H8zM11 7h1v1H11zM14 7h2v1H14zM17 7h2v1H17zM0 8h1v1H0zM3 8h1v1H3zM7 8h3v1H7zM13 8h3v1H13zM17 8h2v1H17zM0 9h1v1H0zM4 9h4v1H4zM10 9h4v1H10zM17 9h1v1H17zM0 10h1v1H0zM2 10h1v1H2zM17 10h1v1H17zM0 11h1v1H0zM2 11h15v1H2zM0 12h2v1H0zM3 12h1v1H3zM8 12h1v1H8zM15 12h1v1H15zM1 13h1v1H1zM3 13h5v1H3zM9 13h7v1H9z"/><path fill="#476568" d="M1 2h1v1H1zM1 3h1v1H1zM1 4h1v1H1zM1 5h1v1H1zM5 5h2v1H5zM11 5h2v1H11zM1 6h1v1H1zM6 6h2v1H6zM11 6h4v1H11zM1 7h1v1H1zM7 7h1v1H7zM13 7h1v1H13zM1 8h1v1H1zM4 8h2v1H4zM10 8h2v1H10zM1 9h1v1H1zM1 10h1v1H1zM1 11h1v1H1z"/><path fill="#4fc3a4" d="M3 3h13v1H3zM3 4h1v1H3zM8 4h1v1H8zM14 4h1v1H14zM2 5h1v1H2zM2 6h1v1H2zM2 7h1v1H2zM2 8h1v1H2zM2 9h1v1H2z"/><path fill="#0d836f" d="M16 3h1v1H16zM9 4h1v1H9zM15 4h2v1H15zM16 5h1v1H16zM16 6h1v1H16zM16 7h1v1H16zM16 8h1v1H16zM3 9h1v1H3zM8 9h2v1H8zM14 9h3v1H14zM3 10h13v1H3z"/><path fill="#8cb2ad" d="M7 5h1v1H7zM13 5h1v1H13zM4 6h2v1H4zM10 6h1v1H10zM4 7h1v1H4zM10 7h1v1H10zM6 8h1v1H6zM12 8h1v1H12z"/><path fill="#fff9dc" d="M6 7h1v1H6zM12 7h1v1H12z"/><path fill="#29605a" d="M16 10h1v1H16z"/><path fill="#ffd36d" d="M4 12h1v1H4zM6 12h2v1H6zM9 12h1v1H9zM11 12h2v1H11zM14 12h1v1H14z"/><path fill="#e59436" d="M5 12h1v1H5zM10 12h1v1H10zM13 12h1v1H13z"/></g></g>
+<text x="70" y="42" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="26" fill="#1c302e">Basalt</text>
+<path d="M302 35H787" fill="none" stroke="#7ebaa9" stroke-width="1.5" stroke-linecap="round" stroke-dasharray=".45 6"/>
+<text x="166" y="40" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="17" fill="#586e70" font-style="italic">jesdga95/basalt</text>
+<text x="864" y="41" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="20" fill="#1c302e">9,936</text>
+<path d="M0 -10L3.05 -3.2 10.3 -2.45 5.0 2.45 6.4 9.5 0 5.9 -6.4 9.5 -5 2.45 -10.3 -2.45 -3.05 -3.2Z" fill="none" stroke="#087a67" stroke-width="1.85" stroke-linecap="round" transform="translate(883 34)" stroke-linejoin="round"/>
+<text x="893" y="75" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="17" fill="#087a67">提供基准数据</text>
+<text x="893" y="100" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="16" fill="#586e70" font-style="italic">19 PRs merged</text>
+<text x="70" y="75" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="19" fill="#374e4b">针对 NVIDIA Blackwell 显卡优化的本地大语言模型推理引擎。</text>
+<text x="70" y="100" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="16.8" fill="#586e70" font-style="italic">A local LLM inference engine optimized for NVIDIA Blackwell GPUs.</text>
+</svg>
