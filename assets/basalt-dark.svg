@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="117" viewBox="0 0 900 117" role="img" aria-label="Basalt · jesdga95/basalt · 11,284 stars · BenJoang 提供基准数据 · 24 PRs merged · 2026-12-31 · 针对 NVIDIA Blackwell 显卡优化的本地大语言模型推理引擎。 A local LLM inference engine optimized for NVIDIA Blackwell GPUs.">
-<title>Basalt · jesdga95/basalt · 11,284 stars · BenJoang 提供基准数据 · 24 PRs merged · 2026-12-31 · 针对 NVIDIA Blackwell 显卡优化的本地大语言模型推理引擎。 A local LLM inference engine optimized for NVIDIA Blackwell GPUs.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="117" viewBox="0 0 900 117" role="img" aria-label="Basalt · jesdga95/basalt · 11,491 stars · BenJoang 提供基准数据 · 24 PRs merged · 2027-01-01 · 针对 NVIDIA Blackwell 显卡优化的本地大语言模型推理引擎。 A local LLM inference engine optimized for NVIDIA Blackwell GPUs.">
+<title>Basalt · jesdga95/basalt · 11,491 stars · BenJoang 提供基准数据 · 24 PRs merged · 2027-01-01 · 针对 NVIDIA Blackwell 显卡优化的本地大语言模型推理引擎。 A local LLM inference engine optimized for NVIDIA Blackwell GPUs.</title>
 <style>@keyframes bob{50%{transform:translateY(-1px)}}
 @keyframes fire{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.82)}}
 @keyframes blink{0%,100%{opacity:.9}45%{opacity:.24}}
@@ -14,7 +14,7 @@
 <text x="70" y="42" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="26" fill="#edf5ef">Basalt</text>
 <path d="M302 35H787" fill="none" stroke="#508b7f" stroke-width="1.5" stroke-linecap="round" stroke-dasharray=".45 6"/>
 <text x="166" y="40" text-anchor="start" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="17" fill="#a0b8b5" font-style="italic">jesdga95/basalt</text>
-<text x="864" y="41" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="20" fill="#edf5ef">11,284</text>
+<text x="864" y="41" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="20" fill="#edf5ef">11,491</text>
 <path d="M0 -10L3.05 -3.2 10.3 -2.45 5.0 2.45 6.4 9.5 0 5.9 -6.4 9.5 -5 2.45 -10.3 -2.45 -3.05 -3.2Z" fill="none" stroke="#66dabc" stroke-width="1.85" stroke-linecap="round" transform="translate(883 34)" stroke-linejoin="round"/>
 <text x="893" y="75" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="17" fill="#66dabc">提供基准数据</text>
 <text x="893" y="100" text-anchor="end" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', 'Noto Serif CJK SC', STSong, SimSun, serif" font-size="16" fill="#a0b8b5" font-style="italic">24 PRs merged</text>
